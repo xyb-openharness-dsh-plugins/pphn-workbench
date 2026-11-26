@@ -1,0 +1,68 @@
+{
+  "topic": "persistent pulmonary hypertension of the newborn (PPHN)",
+  "year": "2026",
+  "snapshotDate": "2026-11-26",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "persistent pulmonary hypertension of the newborn",
+      "note": "英文标准名"
+    },
+    {
+      "keyword": "PPHN",
+      "note": "英文缩写"
+    },
+    {
+      "keyword": "inhaled nitric oxide newborn",
+      "note": "核心干预 iNO"
+    },
+    {
+      "keyword": "新生儿持续肺动脉高压",
+      "note": "中文标准名"
+    }
+  ],
+  "perSourceLimit": 25,
+  "recordCount": 0,
+  "relevantCount": 0,
+  "dbCount": 0,
+  "sourceStatusRows": 24,
+  "channels": [
+    {
+      "sourceId": "chinadrugtrials",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "xyb_chinadrugtrials_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "chictr_online",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "chictr_pancreatic_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "ctv",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "ictrp",
+      "state": "NEEDS_SETUP"
+    }
+  ],
+  "honesty": {
+    "offlineCorpora": "仅记录真实 MCP 在线通道终态，FAILED/TIMEOUT 不计入已查过",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pphn_trials_2026.sqlite": {
+      "sha256": "a1aa6e2a4de5708af2a5063131dc38866dcc661a239c1d6f6bdddca8cc7b0721"
+    }
+  }
+}

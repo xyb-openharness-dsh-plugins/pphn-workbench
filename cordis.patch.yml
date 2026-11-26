@@ -1,0 +1,5 @@
+- insert:
+    - id: pphn-main
+      name: "@xyb-community/pphn-workbench"
+      config:
+        root: !!js dshHomePath('pphn')

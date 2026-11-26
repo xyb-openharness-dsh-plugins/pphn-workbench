@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/pphn-workbench",
+  "title": "小氧宝工作台 · 新生儿持续肺动脉高压",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/pphn-workbench",
+  "description": "新生儿持续肺动脉高压（PPHN）家长工作台：导管前后血氧饱和度差、氧合指数 OI、肺动脉压超声、iNO 撤离阶梯、靶向扩血管用药与出院发育随访",
+  "slug": "pphn",
+  "targetUsers": "新生儿持续肺动脉高压（PPHN）患儿父母与 NICU 家属（代记主体）",
+  "scenario": "NICU 期导管前后 SpO2 差与 OI 趋势整理、iNO 撤离与扩血管药物记录、出院后听力与神经发育随访",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "NICU急性参数与分流建档",
+    "导管前后SpO2与OI趋势",
+    "iNO撤离阶梯与用药记录",
+    "出院后肺超声与发育随访"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}
